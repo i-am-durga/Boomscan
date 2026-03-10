@@ -1,0 +1,44 @@
+# ─── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ─── Virtual Environments ─────────────────────────────────
+venv/
+env/
+.venv/
+.env/
+
+# ─── BoomScan Output (don't commit scan results) ──────────
+output/*.txt
+output/*.xml
+output/*.gnmap
+output/*.json
+!output/.gitkeep
+
+# ─── OS Files ─────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ─── IDE / Editor ─────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+
+# ─── Logs ─────────────────────────────────────────────────
+*.log
+logs/
